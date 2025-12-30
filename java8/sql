@@ -1,0 +1,14 @@
+Write an SQL query to print names of all the employees whose salary greater
+than or equal to the employee with first name "Rita"
+
+
+select ename, esalary from empolyee where esalary >
+(select esalary from empolyee where firstName = 'RITA')
+
+SELECT name
+FROM employee
+WHERE salary >= (
+    SELECT salary
+    FROM employee
+    WHERE first_name = 'Rita'
+);
