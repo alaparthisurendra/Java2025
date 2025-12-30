@@ -1,0 +1,315 @@
+Description : Experience working with Java 1.8 or higher version (well versed with features) Strong in OOPS concepts
+
+Good Hands-on experience into Design Patters (Creational/Structural/ Behavioural) and understand Solid design principles
+
+Hands on experience in Multithreading
+
+Hands-on experience in developing complex web-based applications.
+
+Hands-on experience on building distributed application using Core JAVA, Java8, Spring, Spring boot Good experience into Microservices and its architecture patterns(SAGA,CQRS, API Gateway..etc.)
+
+Hands-on experience RESTful API CI/CD exposure to build pipelines and containerization tools such as Jenkins/Docker
+
+Well versed with unit testing Junit/Mockito/PowerMock.
+
+
+Interested can mark your CV's to rajesh_gorla@epam.com along with below mentioned details
+========================================================================================================
+
+ 1) Competable future call two services and combine result if one service is down how to handle.
+
+ 2) AOP.
+
+ 3) Springboot with aws wil deploy ec2 or ekks.
+
+ 4) Threadexecutor service cpu and pooland queue.
+
+ 5)Given a set of distinct integers, find all possible subsets (the power set).
+  Sample Input: {1, 2, 3}
+  Sample Output: Output: [[], [1], [1, 2], [1, 2, 3], [1, 3], [2], [2, 3], [3]]
+
+ 6) Dependency Injection  & IOC.
+
+ 7) Advantages for kafka over aws & rabbitmq.
+
+ 8) Springboot environment specific how to database passwords  for nonprod vs prod.
+
+ 9) How to call from one serivce to other microservice using synchoronus and asynchorinus.
+
+ 10)
+
+ order -> List<Item> ->
+ Item-> Category, Price
+
+=======
+
+
+@Autowired
+RestTemplate restemplate
+
+url from properties
+
+
+method(){
+
+resttemplate.getforObject(url, )
+}
+
+
+empolyeeList().stream().filter(e -> e.updateLastDate(LOcalDateTime.now)).
+
+@Entity
+@Table(name ="empolyee")
+public class Empolyee{
+
+@PrimaryKey
+@Column(name = "eid")
+private Integer eId;
+private String eName;
+private Double eSalary;
+
+Empolyee(){
+}
+Empolyee(Integer eid, String ename, Double eSalary){
+this.eId = eid;
+this.eName = ename;
+this.eSalary = esalary;
+}
+
+public
+
+===============
+
+int[] res = {30,50,45, 15, 16, 58, 80}
+
+Arrays.sort(res);
+
+for(int i=0; i, res.length()-1; i++){
+boolean swap = true;
+for(int j=i+1; j< res.length()-1; j++){
+   if(res[i] > res[j+1]{
+      temp = res[i];
+      res[i]= res[j];
+      res[j] = temp;Write a program to validate the ordering of the brackets.
+                    String input1= "{[()]}";//correct order
+                    String input2 = "()};//incorrect order
+                    String input3="{{(]}"//incorrect order
+                    String input4="(}";//incorrect order
+                    String input5="()";//correct order
+   }
+   }
+}
+===========
+
+
+What will be the output of this program?
+
+class A
+{
+    static int i;
+    static
+    {
+        System.out.println(1);
+        i = 100;
+    }
+}
+public class StaticInitializationBlock
+{
+    static
+    {
+        System.out.println(2);
+    }
+    public static void main(String[] args)
+    {
+        System.out.println(3);
+        System.out.println(A.i);
+    }
+}
+
+2
+3
+1
+100
+
+
+class Demo {
+    public static void greet() {
+        System.out.println("Hello from static method!");
+    }
+}
+
+public class Test {
+    public static void main(String[] args) {
+        Demo obj = null; //Null Object
+        obj.greet();
+    }
+}
+Id,
+name,
+salary
+
+public int  hashcode(){
+ return
+}
+
+public boolean equals(Empolyee e){
+   if(this.
+}
+
+public class Singleton{
+
+   private static Singleton singleton;
+
+   private Singleton(){}
+
+   public  Singleton getMethod(){
+     if(singleton == null){
+     singleton = new Singleton();
+     return singleton;
+   }
+}
+
+Singleton.getmethod();
+
+
+Q) Write lamda function to add and multiply
+
+@FunctionalInterface
+interface Calculator {
+    int operate(int a, int b);
+}
+
+() -> ((0, a+b)
+
+
+You have the following tables:
+
+#### `orders`
+| order_id | customer_id | order_date |
+|----------|-------------|------------|
+| 1        | 101         | 2023-01-10 |
+| 2        | 102         | 2023-01-12 |
+| 3        | 103         | 2023-01-15 |
+
+#### `customers`
+| customer_id | name     | country   |
+|-------------|----------|-----------|
+| 101         | Alice    | USA       |
+| 102         | Bob      | Canada    |
+| 103         | Charlie  | USA       |
+
+#### `order_items`
+| item_id | order_id | product_id | quantity |
+|---------|----------|------------|----------|
+| 1       | 1        | 201        | 2        |
+| 2       | 1        | 202        | 1        |
+| 3       | 2        | 203        | 5        |
+
+#### `products`
+| product_id | product_name | price |
+|------------|--------------|-------|
+| 201        | Laptop       | 1000  |
+| 202        | Mouse        | 50    |
+| 203        | Keyboard     | 80    |
+
+---
+Questions:
+Write a query to get the total order value for each customer from the USA, including customer name, order ID, and total amount.
+
+
+select ord.id, c.name, p,product_name, max(price) as total from  orders ord inner join customers c
+inner join order_items item  inner join Products p
+on ord.customer_id =c.customer_id  and item.prodcut_id =  p.product_id
+  where ord.country = 'USA' groupby total
+
+  ==========
+
+
+  name, loc, dob
+
+  empolyeeList.stream().sorted(Empolyee:: getDateofBirth()).reversed().collect(Collectors.tolist());
+
+  Boolean e;
+  for(Empolyee e : empolyeeList){
+      if(e.getlocation().equalsIgnoreCase("Bangalore)){
+          e =  true;
+      }
+  }
+
+      addone emp in chennai / remove emp in bangalore loc:
+
+      Map<Integer, Empolyee> empMap = new ConcurrentHashMap<>();
+      empMap.stream().map(e -> e.put(e.getId, e).map(e -> e.getLocation.equals("Bangalore").remove
+
+  empolyeeList.stream().collect(Collectors.toMap());
+
+  =============
+
+  Altimetrick:
+
+  Abstract vs Interface
+
+  ArrayList vs Linkedlist
+
+  Generic Type
+
+  Serilaization disadvantages
+
+  Transient vs Transacional
+
+  Functional Interface
+
+Solid principles
+
+  circular dependency
+
+  qualifer & primary
+
+  abstract factory design pattern
+  factory design pattern
+
+  microservices design pattern.
+
+  EmbeddedKey
+
+  union vs unionAll
+
+  Index  -> two types
+
+  Normalization
+
+  max salary second
+
+  select name, salary from ( select salary, name., Dense_rank() over (order by salary desc) as rnk from empolyees) x where rnk =2
+
+
+
+  String al = "surendraalaparthi";
+
+      /* LinkedHashMap<Character, Long> cmap =  al.chars().mapToObj(w -> (char) w).
+               collect(Collectors.groupingBy(s->s, LinkedHashMap::new, Collectors.counting()));*/
+       // System.out.println(cmap);
+
+        LinkedHashMap<Character, Long> cmap = al.chars().mapToObj(w -> (char) w).
+                collect(Collectors.groupingBy(s->s, LinkedHashMap::new, Collectors.counting()));
+
+        System.out.println(cmap);
+
+        System.out.println(cmap.keySet().stream().findFirst());
+https://www.linkedin.com/in/surendra-alaparthi-842682393/
+
+
+
+Java Backend Developer with 7 years of experience in designing and developing scalable, high-performance web applications using Java, J2EE, Spring, Spring Boot, Spring Batch, RESTful APIs, Microservices, JPA, and Hibernate. Strong expertise in building robust backend systems with Oracle, PostgreSQL, MySQL, and MemSQL.
+
+Proficient in architecting and maintaining microservices, implementing unit and integration testing with JUnit and Mockito, and working with CI/CD pipelines using Jenkins and GitLab CI. Hands-on experience deploying cloud-native applications on PCF and Cloud Foundry.
+
+Currently enhancing skills in Generative AI by learning Python and strengthening mathematical foundations such as algebra, linear equations, and statistics to better understand machine learning concepts.
+
+Experienced with IntelliJ IDEA and Eclipse, with strong Git/GitLab version control practices. Skilled in application monitoring and logging using Log4j. Solid understanding of SDLC and Agile methodologies, with strong analytical abilities, quick learning capability, and excellent collaboration skills within cross-functional teams.
+
+
+
+A/C No: 309006035369
+IFSC: RATN0000210
+BRACH: Malleshwaram
